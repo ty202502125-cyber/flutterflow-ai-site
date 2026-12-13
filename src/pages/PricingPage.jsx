@@ -72,7 +72,7 @@ export default function PricingPage() {
             <table>
               <caption className="sr-only">Comparison of Base, Free Models, and Pro setup packages</caption>
               <thead>
-                <tr><th scope="col">What you get</th><th scope="col">Base <span>$300</span></th><th scope="col">Free Models <span>$500</span></th><th scope="col">Pro <span>$5,000</span></th></tr>
+                <tr><th scope="col">What you get</th><th scope="col">Base <span>₱300</span></th><th scope="col">Free Models <span>₱500</span></th><th scope="col">Pro <span>₱5,000</span></th></tr>
               </thead>
               <tbody>
                 <tr><th scope="row">Environment setup</th><td><span className="table-check">✓<span className="sr-only"> Included</span></span></td><td><span className="table-check">✓<span className="sr-only"> Included</span></span></td><td><span className="table-check">✓<span className="sr-only"> Included</span></span></td></tr>

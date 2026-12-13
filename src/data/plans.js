@@ -6,7 +6,7 @@ export const plans = [
     title: 'A clean, working start.',
     description: 'We set up your environment and connect a limited AI model for your first build.',
     shortDescription: 'Environment setup with one limited AI model.',
-    price: '$300',
+    price: '₱300',
     features: [
       'AI + FlutterFlow environment setup',
       'One limited AI model connected',
@@ -23,7 +23,7 @@ export const plans = [
     title: 'More room to experiment.',
     description: 'We set up your environment with free AI models, so you can explore without paid model fees.',
     shortDescription: 'Environment setup with free AI models configured.',
-    price: '$500',
+    price: '₱500',
     features: [
       'Everything in Base',
       'Free AI models connected',
@@ -41,7 +41,7 @@ export const plans = [
     title: 'The full setup, plus backup.',
     description: 'More model options, advanced setup, and a real person to guide you when an error gets in the way.',
     shortDescription: 'Expanded AI models, advanced setup, and 24-hour guidance.',
-    price: '$5,000',
+    price: '₱5,000',
     features: [
       'Everything in Free Models',
       'Access to more AI models and providers',
